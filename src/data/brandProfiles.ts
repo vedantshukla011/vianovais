@@ -8,6 +8,16 @@ export type BrandProfile = {
   categories: { name: string; description: string }[];
   applications: string[];
   faqs: { question: string; answer: string }[];
+  featuredProduct?: {
+    name: string;
+    summary: string;
+    models: { model: string; bandwidth: string; channels: string; afg: string }[];
+    specifications: string[];
+    pricing: string;
+    pricingNote: string;
+    productUrl: string;
+    datasheetUrl: string;
+  };
 };
 
 export const BRAND_PROFILES: BrandProfile[] = [
@@ -65,6 +75,33 @@ export const BRAND_PROFILES: BrandProfile[] = [
       { name: "Meters and sources", description: "Digital multimeters, source measure instruments, DC supplies and electronic loads for bench testing." },
     ],
     applications: ["Embedded electronics debugging", "Power electronics and switching analysis", "RF and signal integrity measurements", "Education, service and manufacturing test"],
+    featuredProduct: {
+      name: "1 Series DPO Digital Phosphor Oscilloscope",
+      summary: "A compact 12-bit digital oscilloscope for everyday debugging, with a 7-inch touchscreen, serial protocol decoding and 2- or 4-channel configurations.",
+      models: [
+        { model: "DPO1052", bandwidth: "50 MHz", channels: "2", afg: "No" },
+        { model: "DPO1052S", bandwidth: "50 MHz", channels: "2", afg: "25 MHz, 1 channel" },
+        { model: "DPO1054", bandwidth: "50 MHz", channels: "4", afg: "No" },
+        { model: "DPO1054S", bandwidth: "50 MHz", channels: "4", afg: "25 MHz, 1 channel" },
+        { model: "DPO1072", bandwidth: "70 MHz", channels: "2", afg: "No" },
+        { model: "DPO1072S", bandwidth: "70 MHz", channels: "2", afg: "25 MHz, 1 channel" },
+        { model: "DPO1074", bandwidth: "70 MHz", channels: "4", afg: "No" },
+        { model: "DPO1074S", bandwidth: "70 MHz", channels: "4", afg: "25 MHz, 1 channel" },
+        { model: "DPO1102", bandwidth: "100 MHz", channels: "2", afg: "No" },
+        { model: "DPO1102S", bandwidth: "100 MHz", channels: "2", afg: "25 MHz, 1 channel" },
+        { model: "DPO1104", bandwidth: "100 MHz", channels: "4", afg: "No" },
+        { model: "DPO1104S", bandwidth: "100 MHz", channels: "4", afg: "25 MHz, 1 channel" },
+        { model: "DPO1202", bandwidth: "200 MHz", channels: "2", afg: "No" },
+        { model: "DPO1202S", bandwidth: "200 MHz", channels: "2", afg: "25 MHz, 1 channel" },
+        { model: "DPO1204", bandwidth: "200 MHz", channels: "4", afg: "No" },
+        { model: "DPO1204S", bandwidth: "200 MHz", channels: "4", afg: "25 MHz, 1 channel" },
+      ],
+      specifications: ["12-bit ADC", "Up to 1.25 GS/s sample rate (half channels); 625 MS/s with all channels", "10 Mpoints record length per channel", "7-inch capacitive touchscreen", "I²C, SPI and UART serial bus decode"],
+      pricing: "India price on request",
+      pricingNote: "Request a quotation for model availability and configuration-specific pricing. Tektronix lists a US starting price of US$450+; this is a US reference only and not an India price.",
+      productUrl: "https://www.tek.com/en/products/oscilloscopes/1-series-dpo-digital-phosphor-oscilloscope",
+      datasheetUrl: "https://download.tek.com/datasheet/1SeriesDPO-Oscilloscope-Datasheet-EN-48W-74276-0_10Nov2026.pdf",
+    },
     faqs: [
       { question: "Which Tektronix oscilloscope should I choose?", answer: "Compare bandwidth, sample rate, memory depth, channel type, analysis options and probe compatibility against your signal and test plan." },
       { question: "Can ViaNova help source Tektronix probes and accessories?", answer: "Share the oscilloscope model, signal type and measurement range so probe and accessory compatibility can be checked." },

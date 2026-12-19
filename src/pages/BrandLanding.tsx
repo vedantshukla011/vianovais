@@ -113,6 +113,67 @@ const BrandLanding = () => {
         </div>
       </section>
 
+      {profile.featuredProduct && (
+        <section className="border-y border-border bg-muted/40 py-14 md:py-16" aria-labelledby="featured-product-title">
+          <div className="container mx-auto px-4">
+            <p className="text-sm font-bold uppercase tracking-wider text-secondary">Featured Tektronix oscilloscope</p>
+            <div className="mt-2 flex flex-wrap items-end justify-between gap-5">
+              <div>
+                <h2 id="featured-product-title" className="text-3xl font-bold text-foreground">{profile.featuredProduct.name}</h2>
+                <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">{profile.featuredProduct.summary}</p>
+              </div>
+              <div className="rounded-xl border border-secondary/30 bg-card px-5 py-4">
+                <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">Pricing status</p>
+                <p className="mt-1 text-lg font-bold text-foreground">{profile.featuredProduct.pricing}</p>
+              </div>
+            </div>
+
+            <div className="mt-8 grid gap-6 lg:grid-cols-[minmax(0,1.4fr)_minmax(260px,0.6fr)]">
+              <div className="overflow-hidden rounded-xl border border-border bg-card">
+                <div className="border-b border-border px-5 py-4">
+                  <h3 className="font-bold text-foreground">Available model variants</h3>
+                  <p className="mt-1 text-sm text-muted-foreground">Check current sourcing and configuration availability when requesting a quote.</p>
+                </div>
+                <div className="overflow-x-auto">
+                  <table className="w-full min-w-[560px] text-left text-sm">
+                    <thead className="bg-muted text-xs uppercase tracking-wide text-muted-foreground">
+                      <tr><th scope="col" className="px-5 py-3">Model</th><th scope="col" className="px-5 py-3">Bandwidth</th><th scope="col" className="px-5 py-3">Channels</th><th scope="col" className="px-5 py-3">Built-in AFG</th></tr>
+                    </thead>
+                    <tbody className="divide-y divide-border">
+                      {profile.featuredProduct.models.map((item) => (
+                        <tr key={item.model}>
+                          <th scope="row" className="whitespace-nowrap px-5 py-3 font-semibold text-foreground">{item.model}</th>
+                          <td className="px-5 py-3 text-muted-foreground">{item.bandwidth}</td>
+                          <td className="px-5 py-3 text-muted-foreground">{item.channels}</td>
+                          <td className="px-5 py-3 text-muted-foreground">{item.afg}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              <aside className="rounded-xl border border-border bg-card p-5">
+                <h3 className="font-bold text-foreground">Key specifications</h3>
+                <ul className="mt-4 space-y-3">
+                  {profile.featuredProduct.specifications.map((specification) => (
+                    <li key={specification} className="flex gap-2 text-sm leading-relaxed text-muted-foreground"><Check className="mt-0.5 h-4 w-4 shrink-0 text-secondary" />{specification}</li>
+                  ))}
+                </ul>
+                <p className="mt-5 rounded-lg bg-muted p-3 text-xs leading-relaxed text-muted-foreground">{profile.featuredProduct.pricingNote}</p>
+                <div className="mt-5 flex flex-col gap-3">
+                  <Button asChild className="bg-accent font-semibold text-accent-foreground hover:bg-accent-light">
+                    <Link to={`/inquiry?product=${encodeURIComponent("Tektronix 1 Series DPO Oscilloscope")}`}>Request model pricing <ArrowRight className="ml-2 h-4 w-4" /></Link>
+                  </Button>
+                  <a href={profile.featuredProduct.datasheetUrl} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-md border border-border px-4 py-2 text-sm font-semibold text-primary hover:bg-muted">Download official datasheet</a>
+                  <a href={profile.featuredProduct.productUrl} target="_blank" rel="noopener noreferrer" className="text-center text-sm font-semibold text-secondary hover:underline">View Tektronix product page</a>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </section>
+      )}
+
       <section className="border-y border-border bg-muted/40 py-14 md:py-16">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl font-bold text-foreground">Applications and selection</h2>
