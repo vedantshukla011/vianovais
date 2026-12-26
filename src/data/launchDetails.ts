@@ -12,6 +12,7 @@ import flirE52Img from "@/assets/flir-e52.png.asset.json";
 import flirE52Datasheet from "@/assets/flir-e52-datasheet.pdf.asset.json";
 import micsigSigofitGen3 from "@/assets/micsig-catalog/product-sigofit-gen-3-moip.jpg";
 import micsigRogowskiRcp from "@/assets/micsig-catalog/product-rcp-series.jpg";
+import vianovaLogo from "@/assets/logo-vianova.jpg";
 
 export type LaunchDetail = {
   slug: string;
@@ -316,6 +317,104 @@ export const launchDetails: LaunchDetail[] = [
       "Inductor, capacitor and transformer QA",
       "Automated sorting via HANDLER interface",
       "Educational and R&D component characterisation",
+    ],
+  },
+  {
+    slug: "unit-ut3200-series",
+    title: "UNI-T UT3200 Series Multi-Channel Temperature Data Logger",
+    shortTitle: "UNI-T UT3200 Series Temperature Logger",
+    brand: "UNI-T",
+    model: "UT3208 / UT3216 / UT3224 / UT3232",
+    category: "Temperature Data Loggers",
+    image: "/brand-logos/uni-t.svg",
+    seoTitle: "UNI-T UT3200 Series Temperature Data Logger | ViaNova",
+    seoDescription: "Explore UNI-T UT3200 multi-channel temperature loggers with 8, 16, 24 or 32 thermocouple channels, multi-type thermocouple support and USB / RS-232 connectivity.",
+    description: "The UNI-T UT3200 Series is a benchtop multi-channel temperature logger for monitoring several measurement points at once. The series includes 8, 16, 24 and 32 channel models, supports common thermocouple types and provides numerical, curve and histogram views. Select a model based on channel count and confirm sensor and operating requirements against the manufacturer documentation.",
+    highlights: [
+      "Four model options with 8, 16, 24 or 32 thermocouple channels",
+      "Supports J, K, T, E, S, N, B and R thermocouples",
+      "4.3-inch display with numerical and graphical views",
+      "USB data storage and RS-232 communication",
+      "High / low temperature alarms and thermocouple open-circuit detection",
+    ],
+    specs: [
+      { label: "Series models", value: "UT3208, UT3216, UT3224, UT3232" },
+      { label: "Channel count", value: "8, 16, 24 or 32 (model dependent)" },
+      { label: "Thermocouple types", value: "J, K, T, E, S, N, B and R" },
+      { label: "Temperature range", value: "-200 °C to 1800 °C (sensor / thermocouple dependent)" },
+      { label: "Resolution", value: "0.1 °C" },
+      { label: "Display", value: "4.3-inch TFT LCD" },
+      { label: "Connectivity", value: "RS-232 and USB" },
+      { label: "Alarm / detection", value: "Upper and lower limit alarm; thermocouple open-circuit detection" },
+    ],
+    applications: [
+      "Multi-point temperature monitoring on production lines",
+      "Thermal testing of motors, transformers and electrical appliances",
+      "Laboratory and quality inspection measurements",
+      "Temperature surveys for heating equipment and industrial processes",
+    ],
+  },
+  {
+    slug: "vianova-high-power-dc-supplies",
+    title: "ViaNova High-Power DC Power Supplies (Made in India)",
+    shortTitle: "ViaNova High-Power DC Power Supplies",
+    brand: "ViaNova",
+    model: "Configurable series",
+    category: "High-Power DC Power Supplies",
+    image: vianovaLogo,
+    seoTitle: "ViaNova High-Power DC Power Supplies | Made in India",
+    seoDescription: "Explore ViaNova high-power DC power supply configurations made in India. Download the supplied Joma EV-DC power product selection guide and request a rating-specific quotation.",
+    description: "ViaNova high-power DC power supplies are made in India and offered in configurations selected for the required output rating and application. Use the attached EV-DC product selection guide to review the available product ratings, then contact ViaNova with your voltage, current and operating requirements for a suitable quotation.",
+    documents: [
+      { label: "EV-DC power product selection guide", url: "/assets/documents/vianova-joma-ev-dc-power-selection-guide.pdf", filename: "Joma-EV-DC-Power-Product-Selection-Guide.pdf", description: "Supplied product selection guide with EV-DC power supply ratings and product options · PDF" },
+    ],
+    highlights: [
+      "Made in India",
+      "High-power DC supply configurations for demanding applications",
+      "Use the selection guide to compare available ratings",
+      "ViaNova can help match a configuration to your application requirements",
+    ],
+    specs: [
+      { label: "Product family", value: "ViaNova high-power DC power supplies" },
+      { label: "Manufacturing", value: "Made in India" },
+      { label: "Output ratings", value: "Refer to the attached EV-DC product selection guide" },
+      { label: "Configuration", value: "Confirm voltage, current and operating requirements when requesting a quote" },
+    ],
+    applications: [
+      "DC source requirements for production and test setups",
+      "Electrical and electronics development laboratories",
+      "Power system and equipment testing",
+      "Applications requiring a high-power DC output configuration",
+    ],
+  },
+  {
+    slug: "vianova-variac",
+    title: "ViaNova VARIAC (Variable AC Voltage Source)",
+    shortTitle: "ViaNova VARIAC Variable AC Voltage Source",
+    brand: "ViaNova",
+    model: "Variable output",
+    category: "AC Voltage Sources",
+    image: vianovaLogo,
+    seoTitle: "ViaNova VARIAC Variable AC Voltage Source | ViaNova",
+    seoDescription: "Request a ViaNova VARIAC for controlled variable AC voltage in testing, servicing and laboratory applications. Ask for a rating and configuration suited to your load.",
+    description: "A ViaNova VARIAC provides adjustable AC output voltage for applications that need controlled variation of an AC supply. Rating, phase, current capacity and construction depend on the selected configuration; share your input supply and load requirements with ViaNova when requesting a quotation.",
+    highlights: [
+      "Adjustable AC output voltage for controlled testing",
+      "Useful for electrical service, laboratory and equipment test work",
+      "Rating and configuration selected for the application",
+      "Contact ViaNova to confirm input, output and load requirements",
+    ],
+    specs: [
+      { label: "Product type", value: "Variable AC voltage source (Variac)" },
+      { label: "Output voltage", value: "Adjustable; range depends on selected configuration" },
+      { label: "Phase and current rating", value: "Confirm with ViaNova for the required model" },
+      { label: "Input supply and enclosure", value: "Configuration dependent; specify application requirements when requesting a quote" },
+    ],
+    applications: [
+      "Controlled AC voltage adjustment during equipment testing",
+      "Electrical servicing and troubleshooting",
+      "Laboratory and educational demonstrations",
+      "Bench and industrial applications, subject to selected rating",
     ],
   },
   {
